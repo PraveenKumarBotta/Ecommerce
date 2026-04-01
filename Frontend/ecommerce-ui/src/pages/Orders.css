@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  overflow: scroll; /* ❌ remove scroll */
+}
+
+
+.orders-container {
+  min-height: 100vh;
+  padding: 40px;
+
+  background: url("../assets/bg.jpg") no-repeat center center fixed;
+  background-size: cover;
+
+  text-align: center;
+  color: rgb(36, 31, 31);
+
+  overflow-y: scroll;
+  overflow-x: scroll;
+ 
+}
+
+
+/* GRID */
+.orders-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* CARD */
+.order-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* BUTTONS */
+.order-card button {
+  margin: 5px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.order-card button:first-of-type {
+  background: #22c55e;
+}
+
+.order-card button:last-of-type {
+  background: #ef4444;
+}
+
+/* MESSAGES */
+.success-msg {
+  color: #22c55e;
+}
+
+.error-msg {
+  color: #ef4444;
+}

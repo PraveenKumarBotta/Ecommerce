@@ -1,0 +1,92 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px 30px;
+  background: rgba(17, 24, 39, 0.95);
+  color: white;
+  backdrop-filter: blur(10px);
+  
+  position: sticky;
+  top: 0;
+}
+
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* LINKS */
+.nav-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #ddd;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #facc15;
+}
+
+/* ACTIVE LINK */
+.nav-links a.active {
+  border-bottom: 2px solid #facc15;
+}
+
+/* BUTTONS */
+.btn-register {
+  background: #facc15;
+  padding: 6px 14px;
+  border-radius: 6px;
+  color: black !important;
+}
+
+.btn-logout {
+  margin-left: 20px;
+  background: #ef4444;
+  border: none;
+  padding: 6px 14px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* HAMBURGER */
+.hamburger {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* MOBILE MENU */
+.mobile-menu {
+  display: none;
+}
+
+.mobile-menu.open {
+  display: flex;
+  flex-direction: column;
+
+  position: absolute;
+  top: 60px;
+  right: 10px;
+
+  background: #111827;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}

@@ -1,0 +1,92 @@
+/* MAIN CONTAINER (same style as products) */
+.profile-container {
+  min-height: 100vh;
+  width: 100%;
+
+  background: url("../assets/bg.jpg") no-repeat center center fixed;
+  background-size: cover;
+
+  padding: 40px;
+  text-align: center;
+}
+
+/* PROFILE CARD */
+.profile-card {
+  margin: auto;
+  margin-top: 80px;
+
+  width: 350px;
+  padding: 30px;
+
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+
+  border-radius: 15px;
+  color: white;
+
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* TITLE */
+.profile-card h2 {
+  margin-bottom: 20px;
+}
+
+/* INPUT + BUTTON COMMON */
+.profile-card input,
+.profile-card button {
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 10px;
+}
+
+/* INPUT */
+.profile-card input {
+  padding: 14px;
+  margin-bottom: 15px;
+
+  background: rgba(255, 255, 255, 0.85);
+  border: none;
+  outline: none;
+
+  font-size: 14px;
+}
+
+/* BUTTON */
+.profile-card button {
+  padding: 14px;
+  margin-top: 5px;
+
+  background: #facc15;
+  border: none;
+
+  font-weight: bold;
+  font-size: 15px;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* HOVER */
+.profile-card button:hover {
+  background: #eab308;
+  transform: scale(1.02);
+}
+
+/* SUCCESS MESSAGE */
+.success-msg {
+  background: rgba(0, 255, 0, 0.15);
+  color: #4ade80;
+  padding: 8px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+/* ERROR MESSAGE */
+.error-msg {
+  background: rgba(255, 0, 0, 0.2);
+  color: #ff4d4d;
+  padding: 8px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
